@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "608877915670",
+    "project_id": "nsda-project3-86206",
+    "storage_bucket": "nsda-project3-86206.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608877915670:android:c08f3de6430206174f0f37",
+        "android_client_info": {
+          "package_name": "com.example.nsda_project3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8jPMbZlsqMrkzptpSflW0WZZOAt1cNrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:608877915670:android:a102eab78e13e3b34f0f37",
+        "android_client_info": {
+          "package_name": "com.example.nsdajob_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8jPMbZlsqMrkzptpSflW0WZZOAt1cNrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
